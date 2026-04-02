@@ -1,2 +1,7 @@
-# python-quiz-game
-Simple Python quiz game that asks questions and tracks the score.
+# Python Quiz Game
+
+A simple Python quiz game that asks the user questions and tracks their score.
+
+## How to run
+
+python quiz.py
